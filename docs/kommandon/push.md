@@ -61,7 +61,7 @@ Force push skriver över historiken på remote. Kör det bara på din egna branc
 
 `--force-with-lease` är snällare — den vägrar om remote har commits du inte har lokalt. Bra skyddsnät.
 
-**Kör aldrig force push på `main`.** Någonsin.
+**Kör aldrig force push på `main`.** Någonsin. Inte ens på fredagar. Särskilt inte på fredagar.
 
 ## Push av tags
 

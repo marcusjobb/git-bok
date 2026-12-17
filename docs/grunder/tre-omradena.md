@@ -27,6 +27,8 @@ flowchart LR
 
 GitHub är ett **fjärrrepository** — en kopia av historiken som ligger online. Du synkar dit med `git push` (ladda upp) och hämtar med `git pull` (ladda ner).
 
+Tänk på det som att packa ett paket: grejerna ligger på bordet, du lägger dem i lådan, och sedan tejpar du igen den.
+
 ## git add — Working Directory → Staging Area
 
 Flyttar en ändring till förberedelseplatsen — du säger "ja, den här filen ska vara med i nästa sparning."

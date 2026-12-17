@@ -91,3 +91,5 @@ chore:    inget som påverkar användaren
 refactor: omstrukturering
 test:     lägga till eller ändra tester
 ```
+
+Vad har vi lärt oss? Döp branchen så att du själv förstår den en måndagsmorgon.

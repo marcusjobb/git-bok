@@ -91,3 +91,5 @@ Och använd environment variables eller Azure Key Vault / AWS Secrets Manager f�
 ---
 
 > **Kom ihåg:** Om en nyckel har sett dagsljus i ett Git-repo — oavsett hur kort tid — behandla den som komprometterad. Rotera alltid.
+
+Vad har vi lärt oss? Rotera först, städa sedan, och låt `.gitignore` vara på plats från dag ett.

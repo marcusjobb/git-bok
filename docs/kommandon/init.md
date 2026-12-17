@@ -55,4 +55,4 @@ Du behöver aldrig röra det manuellt. Men det är bra att veta att det finns �
 rm -rf .git
 ```
 
-Mappen är en vanlig mapp igen. Hela historiken är borta. Kör inte detta om du inte menar det.
+Mappen är en vanlig mapp igen. Hela historiken är borta. Kör inte detta om du inte menar det. Här finns ingen ångraknapp.

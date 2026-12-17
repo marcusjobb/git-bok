@@ -50,7 +50,7 @@ GitHub är den absolut vanligaste, men det finns alternativ — alla använder G
 | **Azure DevOps** | Microsoft | Företagsvärlden, Microsoftekosystemet |
 | **Bitbucket** | Atlassian | Jira-integration |
 
-Lär du dig Git fungerar du med alla av dem.
+Lär du dig Git fungerar du med alla av dem. Grymt bra affär.
 
 ## Varför spelar det roll?
 

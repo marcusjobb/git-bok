@@ -7,7 +7,7 @@ nav_order: 99
 
 # Testa dig själv — Konflikter
 
-Utan att kolla:
+Utan att kolla, och utan panik:
 
 1. Vad betyder `<<<<<<< HEAD`, `=======` och `>>>>>>> origin/main` i en konfliktfil?
 

@@ -7,6 +7,8 @@ nav_order: 20
 
 # GitHub Flow
 
+Om Git Flow var för mycket att hålla i huvudet kommer det här att kännas som en lättnad.
+
 ## Grundidén
 
 GitHub Flow är Git Flows enkla motsats — **en** permanent branch (`main`) och korta, kortlivade feature branches. Ingen `develop`, ingen `release/*`, ingen `hotfix/*`. Allt som mergas till `main` ska kunna deployas direkt.

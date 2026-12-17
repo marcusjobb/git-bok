@@ -9,6 +9,8 @@ nav_order: 10
 
 Det händer alla. Du jobbar intensivt, glömmer att byta branch, och committar direkt på `main`. Eller på fel feature-branch. Ingen fara — det är fixbart.
 
+Välj det scenario som liknar ditt, resten kan du hoppa över.
+
 ## Scenario 1: En commit på fel branch, inte pushad
 
 Du är på `main` och har gjort en commit som borde vara på `feature/rabattkod`.

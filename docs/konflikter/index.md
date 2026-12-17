@@ -12,3 +12,5 @@ En merge-konflikt uppstår när Git inte kan slå ihop två versioner av samma f
 | Sida | Innehåll |
 |------|---------|
 | Merge-konflikt | Vad det är, konfliktmarkeringar, hur man löser dem |
+
+Vi tar den tillsammans, en markering i taget.

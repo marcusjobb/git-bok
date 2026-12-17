@@ -98,3 +98,5 @@ Hi dittnamn! You've successfully authenticated
 ```
 
 Behövs framför allt om du hanterar mer än ett GitHub-konto på samma dator. En enda inloggning räcker det att logga in via webbläsaren när Git frågar första gången.
+
+Går det snett någon gång? Kör `git status` igen och läs vad Git säger, för Git brukar faktiskt berätta vad du ska göra.

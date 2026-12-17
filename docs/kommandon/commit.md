@@ -90,4 +90,4 @@ git commit --amend          # ändra senaste committen (meddelande eller innehå
 git commit --amend --no-edit  # lägg till fler filer utan att ändra meddelandet
 ```
 
-**Obs:** `--amend` skriver om historiken. Kör aldrig `--amend` på en commit du redan pushat till en delad branch — du skapar problem för alla andra på branchen.
+**Tänk på att** `--amend` skriver om historiken. Kör aldrig `--amend` på en commit du redan pushat till en delad branch, du skapar problem för alla andra på branchen.

@@ -55,3 +55,5 @@ Bra om en kollega formaterat om hela filen — utan `-w` pekar blame på formate
 ## I VS Code
 
 Du behöver inte alltid terminalen. VS Code (och de flesta git-klienter) visar blame inline bredvid koden när du håller muspekaren på en rad, eller via `Git: Toggle File Blame` i kommandopaletten.
+
+Och när det visar sig att raden är din egen från i våras… det har hänt de bästa.

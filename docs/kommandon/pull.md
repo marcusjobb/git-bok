@@ -74,7 +74,7 @@ Kör det här varje morgon, eller varje gång du byter tillbaka till en delad br
 error: Your local changes to the following files would be overwritten by merge
 ```
 
-Git vägrar mergea för att du har lokala ändringar som inte är committade. Lösning:
+Git vägrar mergea för att du har lokala ändringar som inte är committade. Det är snällt av Git, faktiskt. Lösning:
 
 ```bash
 git stash       # parkera ändringarna

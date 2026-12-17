@@ -113,6 +113,6 @@ Konvertera till vanlig PR när du är klar: `Ready for review`.
 
 ## Vad händer om testerna är röda?
 
-Enkelt: du fixar det, committar, och pushar. PR:en uppdateras automatiskt. Testerna körs igen.
+Ingen fara, det är därför testerna finns. Du fixar det, committar, och pushar. PR:en uppdateras automatiskt. Testerna körs igen.
 
 Mergea aldrig med röda CI-tester om inte någon annan aktivt har sagt att det är OK just nu — och även då bör du dokumentera varför i PR-beskrivningen.

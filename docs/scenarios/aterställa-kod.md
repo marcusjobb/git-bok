@@ -9,7 +9,7 @@ nav_order: 70
 
 Du körde `git reset --hard`. Eller rebaser gick fel. Eller du tappade en branch. Koden verkar borta.
 
-Den är troligtvis inte det.
+Den är troligtvis inte det. Andas lugnt, vi går och hämtar den.
 
 ## git reflog — Git minns allt
 

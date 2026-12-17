@@ -6,6 +6,8 @@ nav_order: 90
 
 # Resurser
 
+Du behöver inte kunna allt utantill, det räcker långt att veta var man tittar.
+
 Bra ställen att fortsätta lära sig, ladda ner verktyg och hitta plattformar att jobba på.
 
 ## Lär dig mer

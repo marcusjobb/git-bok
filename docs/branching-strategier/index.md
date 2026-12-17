@@ -19,3 +19,5 @@ Det finns inte ett rätt svar — olika strategier passar olika typer av produkt
 | Branch-namngivning      | Konventioner, prefix, Conventional Commits                    |
 | Pull Requests           | Bra PR-beskrivningar, kodgranskning, Draft PR                 |
 | Merge-strategier        | Merge vs squash vs rebase — när man väljer vad                |
+
+Har ni redan ett sätt som fungerar för teamet? Då behöver ni inte byta bara för att ett annat har ett coolare namn.

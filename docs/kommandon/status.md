@@ -77,4 +77,4 @@ Första kolumnen = staging area. Andra kolumnen = working directory. `??` = untr
 git status → git add → git commit → git push
 ```
 
-Varje gång. Utan undantag. Det tar tre sekunder och räddar dig från att committa fel filer.
+Varje gång. Utan undantag. Det tar tre sekunder och räddar dig från att committa fel filer. Bästa försäkringen du kan få.

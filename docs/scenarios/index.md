@@ -20,3 +20,5 @@ Det här avsnittet handlar om det andra. Konkreta situationer, i stigande svåri
 | [Rebase gick fel](rebase-fel/) | Rebasen skapade kaos — hur tar man sig ur? |
 | [Vem ändrade vad och när](vem-andrade/) | `git blame`, `git log -S`, `git bisect` i kombination |
 | [Återställa förlorad kod](aterställa-kod/) | `git reflog` som sista utväg |
+
+Vi löser dem tillsammans. Börja med den som liknar din.

@@ -26,7 +26,7 @@ flowchart LR
     style RE fill:#1565c0,stroke:#0d47a1,color:#fff
 ```
 
-Hämta ändringar från remote — utan att röra din lokala kod.
+Hämta ändringar från remote — utan att röra din lokala kod. Titta men inte röra, alltså.
 
 ```bash
 git fetch

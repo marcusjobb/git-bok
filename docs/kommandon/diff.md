@@ -61,3 +61,5 @@ git diff --stat
 ```
 
 Bra för att snabbt se hur stor en ändring är utan att läsa varje rad.
+
+Ta för vana att kika innan du committar. Det är billigare än att förklara efteråt.

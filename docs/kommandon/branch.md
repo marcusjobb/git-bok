@@ -7,6 +7,8 @@ nav_order: 40
 
 # git branch
 
+Vill du testa något utan att förstöra det som fungerar? Då gör du en branch.
+
 Hantera branches — lista, skapa och ta bort.
 
 ## Lista branches

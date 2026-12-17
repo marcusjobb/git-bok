@@ -7,6 +7,8 @@ nav_order: 155
 
 # git tag
 
+En bokmärkesflik i historiken, så att du hittar tillbaka till "den versionen som faktiskt fungerade".
+
 Sätt ett namn på en specifik commit — vanligtvis för att markera en release.
 
 ```bash

@@ -9,7 +9,7 @@ has_children: true
 
 Du pushar kod. En minut senare vet du om den kompilerar, om testerna går igenom, och om kodkvaliteten håller — utan att du gjort något.
 
-Det är GitHub Actions.
+Det är GitHub Actions. Hur coolt som helst.
 
 | Sida | Innehåll |
 |------|---------|

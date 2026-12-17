@@ -7,7 +7,7 @@ nav_order: 20
 
 # Ångra en push
 
-Du pushade och insåg direkt efteråt att något var fel. Kanske fel branch, kanske halvfärdig kod, kanske ett commit-meddelande som inte borde ha gått ut.
+Du pushade och insåg direkt efteråt att något var fel. Oh Noes! Kanske fel branch, kanske halvfärdig kod, kanske ett commit-meddelande som inte borde ha gått ut.
 
 Det finns inte ett säkert sätt att ta bort något från en delad remote. Men det finns sätt att hantera det.
 

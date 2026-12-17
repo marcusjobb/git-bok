@@ -53,7 +53,7 @@ Committa filen och pusha. Fliken **Actions** på GitHub visar varje steg i realt
 
 **`actions/setup-dotnet@v4`** — installerar angiven .NET-version. `9.0.x` matchar den senaste patch-versionen av .NET 9.
 
-**`dotnet restore`** — laddar ner NuGet-paket. Måste köras innan build.
+**`dotnet restore`** — laddar ner NuGet-paket. Glöm inte att det måste köras innan build.
 
 **`dotnet build --no-restore`** — kompilerar projektet. `--no-restore` hoppar över att ladda ner paket igen (vi gjorde det i föregående steg). `--configuration Release` bygger i Release-läge, inte Debug.
 
@@ -110,3 +110,5 @@ Lägg det här steget **före** `dotnet restore`. Nästa körning hittar paketen
 | ❌ Rött kryss på "Kör tester" | Tester misslyckas — koden bygger men beter sig fel |
 
 Klicka på det röda krysset i GitHub → Actions → jobbet → det specifika steget för att se exakt vilket fel som uppstod.
+
+Och blir det rött första gången? Oh Noes!.. lugnt, det löser vi. Loggen berättar var det gick snett.

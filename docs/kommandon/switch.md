@@ -7,6 +7,8 @@ nav_order: 50
 
 # git switch
 
+Ett kommando, en uppgift: byta gren. Skönt med något så okomplicerat.
+
 Byt branch. Det moderna alternativet till `git checkout` för just det syftet.
 
 ```bash

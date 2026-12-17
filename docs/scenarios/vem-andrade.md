@@ -9,6 +9,8 @@ nav_order: 60
 
 Något är trasigt. Du vet inte sedan när, och du vet inte vem som rörde det. Det här är detektivarbete — och Git har verktygen.
 
+Plocka fram förstoringsglaset och pipan. Målet är att förstå vad som hände, inte att skämma ut någon.
+
 ## Steg 1: Hitta den skyldiga raden — git blame
 
 ```bash

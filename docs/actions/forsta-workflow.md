@@ -9,6 +9,8 @@ nav_order: 20
 
 En minimal workflow som körs varje gång du pushar — och berättar om något gick fel.
 
+Vi börjar lätt. Den gör inget märkvärdigt, men den gör det helt själv.
+
 ## Skapa filen
 
 ```bash

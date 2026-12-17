@@ -86,3 +86,5 @@ VS Code har inbyggt stöd för merge-konflikter. Det visar `Accept Current Chang
 ## Tips: minska konflikter i framtiden
 
 Konflikter uppstår när branches lever länge och divergerar. Mergea (eller rebasea) `main` till din feature-branch regelbundet — hellre många små konflikter längs vägen än en stor i slutet.
+
+La du märke till att den bästa lösningen ofta var att kombinera båda? Det gäller förvånansvärt ofta, prata gärna med den som skrev den andra raden.

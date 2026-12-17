@@ -105,7 +105,7 @@ curl -o .gitignore https://www.toptal.com/developers/gitignore/api/csharp,visual
 
 `.gitignore` ska vara **första eller andra committen** i ett nytt repo — inte något du lägger till "sen".
 
-Varför? Filer som redan är trackade ignoreras inte av `.gitignore`, även om du lägger till dem efteråt. Du måste aktivt berätta för Git att sluta tracka dem:
+Varför? Tänk på att filer som redan är trackade ignoreras inte av `.gitignore`, även om du lägger till dem efteråt. Du måste aktivt berätta för Git att sluta tracka dem:
 
 ```bash
 git rm --cached appsettings.Development.json

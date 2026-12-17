@@ -7,6 +7,8 @@ nav_order: 85
 
 # git remote
 
+Ditt repo vet inte av sig självt var det bor på nätet, så vi ger det en adress.
+
 ```mermaid
 flowchart LR
     WD["Working Directory"]

@@ -9,7 +9,7 @@ nav_order: 50
 
 Rebase är kraftfullt. Det är också det kommando som flest personer stör till på ett sätt som känns oöverskådligt.
 
-Det goda: det finns nästan alltid en väg tillbaka.
+Det goda: det finns nästan alltid en väg tillbaka. Så lägg ner brandsläckaren en stund.
 
 ## Avbryta en pågående rebase
 

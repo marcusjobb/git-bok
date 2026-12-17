@@ -70,3 +70,5 @@ git lg
 * 9d2e1f0 (main) fix: förhindra krasch när kundvagnen är tom
 * 7b4a3c8 feat: lägg till kundvagn
 ```
+
+Projektets dagbok, alltså. Skriv bra commit-meddelanden så blir den rolig att läsa.

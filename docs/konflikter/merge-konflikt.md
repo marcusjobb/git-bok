@@ -7,6 +7,8 @@ nav_order: 10
 
 # Merge-konflikt
 
+Stora bokstäver och konstiga pilar i din kod? Lugnt, ingenting är sönder.
+
 ## Vad som händer
 
 En merge-konflikt uppstår när Git inte kan slå ihop två versioner av samma fil automatiskt. Det händer när du och någon annan (eller du på två ställen) har ändrat **samma rad** i samma fil, och Git inte vet vilken version som ska gälla.

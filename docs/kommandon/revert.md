@@ -7,6 +7,8 @@ nav_order: 140
 
 # git revert
 
+Gjort är gjort, men det går att göra tvärtom.
+
 Ångra en commit — men på ett säkert sätt som fungerar på delade branches.
 
 ```bash

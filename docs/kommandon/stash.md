@@ -78,4 +78,4 @@ git stash -u
 
 ## Snabbvarning
 
-En stash är lokal — den pushas inte till GitHub. Om du tappar bort din dator eller råkar köra `git stash clear` av misstag är stasharna borta. Lita inte på stash för långtidsförvaring — committa hellre (på en work-in-progress branch) om det handlar om mer än ett par timmar.
+Tänk på att en stash är lokal, den pushas inte till GitHub. Om du tappar bort din dator eller råkar köra `git stash clear` av misstag är stasharna borta. Lita inte på stash för långtidsförvaring — committa hellre (på en work-in-progress branch) om det handlar om mer än ett par timmar.

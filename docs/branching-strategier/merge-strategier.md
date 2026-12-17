@@ -90,7 +90,7 @@ gitGraph
 
 `C'`, `D'` och `E'` är tekniskt sett nya commits — samma innehåll som `C`, `D`, `E` men med ny hash och ny startpunkt. Historiken ser ut som om allt alltid jobbat rakt fram på `main`. Extremt ren, men:
 
-> **Rör aldrig en delad branch med rebase.**
+> **Tänk på det här: rör aldrig en delad branch med rebase.**
 
 Om du rebasar `main` eller en branch som andra jobbar på har du skrivit om historiken de bygger på. Deras commits pekar nu på commits som inte finns längre. Det är ett bra sätt att förstöra en måndag.
 

@@ -33,3 +33,5 @@ En sida per kommando — syntax, flaggor, och konkreta exempel. Använd som refe
 | [git status](status/) | Kolla läget — kör alltid det här först |
 | [git switch](switch/) | Byt branch |
 | [git tag](tag/) | Markera en specifik commit med ett namn |
+
+Vet du inte vilket du behöver? Börja med `git status`. Det gör vi nästan alltid.

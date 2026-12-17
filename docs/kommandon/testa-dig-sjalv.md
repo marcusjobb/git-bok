@@ -7,7 +7,7 @@ nav_order: 999
 
 # Testa dig själv — Kommandon
 
-Inga facit på nästa sida. Det är meningen.
+Inga facit på nästa sida. Det är meningen. Terminalen är facit, och den säger till.
 
 ---
 

@@ -7,7 +7,7 @@ nav_order: 99
 
 # Testa dig själv — Branching-strategier
 
-Utan att kolla:
+Utan att kolla, gissa hellre än att hoppa över:
 
 1. Vilken branch-typ i Git Flow mergas till **både** `main` och `develop`, och varför?
 

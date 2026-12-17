@@ -7,6 +7,8 @@ nav_order: 80
 
 # git clone
 
+Oftast det första kommandot du kör i ett nytt projekt.
+
 Kopiera ett repo till din dator — med hela historiken.
 
 ```bash

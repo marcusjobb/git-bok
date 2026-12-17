@@ -135,3 +135,5 @@ Koden är "borta". Återskapa den med `git reflog`.
 3. En merge-konflikt uppstår alltid när två branches ändrat exakt samma rad.
 4. `git rebase --abort` är alltid säkert att köra.
 5. `git bisect` kräver att du vet vilken commit som introducerade buggen.
+
+Vad har vi lärt oss? Att det går att öva på katastrofer i lugn och ro, så att den riktiga känns bekant.

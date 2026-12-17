@@ -58,7 +58,7 @@ Skapar alltid en merge-commit, även om fast-forward vore möjlig. Bra om du vil
 
 ## Avbryta en merge
 
-Är du mitt i en merge med konflikter och vill backa?
+Är du mitt i en merge med konflikter och vill backa? Det får man.
 
 ```bash
 git merge --abort

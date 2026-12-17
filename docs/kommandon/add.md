@@ -37,7 +37,7 @@ git add -p                  # interaktivt — välj rad för rad
 
 ## Varför inte alltid `git add .`?
 
-`git add .` tar **allt** — inklusive filer du inte menat att committa. En temporär testfil, ett lösenord du glömt i `appsettings.json`, en halvfärdig klass du inte är klar med.
+`git add .` tar **allt**, inklusive filer du inte menat att committa. En temporär testfil, ett lösenord du glömt i `appsettings.json`, en halvfärdig klass du inte är klar med. Allt följer med, som när man häller ut hela väskan på bordet.
 
 Vana att bygga: `git status` → `git add <specifika filer>` → `git status igen` → `git commit`.
 

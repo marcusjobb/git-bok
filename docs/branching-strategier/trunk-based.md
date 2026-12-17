@@ -7,6 +7,8 @@ nav_order: 30
 
 # Trunk-based development
 
+Alla på samma gren, hela tiden. Det låter som ett recept på kaos, eller hur? Vi tittar på varför det kan fungera.
+
 ## Grundidén
 
 Trunk-based development går längre än GitHub Flow: så gott som **alla** committar direkt till huvudgrenen (`trunk`/`main`), i väldigt små steg, flera gånger om dagen. Branches — om de överhuvudtaget används — lever i timmar, inte dagar.

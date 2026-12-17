@@ -7,6 +7,8 @@ nav_order: 10
 
 # Git Flow
 
+Fem sorters brancher. Det låter som mycket, men tänk dem som filer på en motorväg: var och en har sin fart och sin avfart.
+
 ## Grundidén
 
 Git Flow (myntad av Vincent Driessen 2010) är den mest strukturerade branching-strategin — den definierar **fem** olika typer av branches, var och en med ett specifikt syfte och en specifik livslängd.

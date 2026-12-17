@@ -52,7 +52,7 @@ git reset --hard HEAD~1
 
 Ångrar committen **och kastar bort alla ändringar**. Koden är borta. Working directory återgår till tillståndet i föregående commit.
 
-Kör inte `--hard` utan att vara säker på att du inte behöver koden. Och kör aldrig `--hard` på commits du redan pushat — då skriver du om historiken som andra bygger på.
+Kör inte `--hard` utan att vara säker på att du inte behöver koden. Och kör aldrig `--hard` på commits du redan pushat, då skriver du om historiken som andra bygger på. Yoda code is, gone it will be.
 
 Om du råkade köra `--hard` och vill ha tillbaka koden: titta på [`git reflog`](reflog.md) — det finns ofta en väg tillbaka.
 

@@ -11,6 +11,8 @@ Du behöver ett riktigt GitHub-repo för det här — det går inte att simulera
 
 ---
 
+Här får du ha sönder saker med flit. Det är inte varje dag.
+
 ## Del 1 — Skapa din första workflow
 
 Skapa en workflow-fil i ditt testmiljö-repo:

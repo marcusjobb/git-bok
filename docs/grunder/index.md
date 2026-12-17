@@ -9,7 +9,7 @@ has_children: true
 
 Git är ett versionshanteringssystem — en tidsmaskin för din kod. Det håller koll på varje ändring du gör, så du alltid kan gå tillbaka och se hur ett projekt såg ut igår, förra veckan, eller dagen innan allt gick sönder.
 
-Utan Git slutar det ofta såhär:
+Känner du igen det här? Utan Git slutar det ofta såhär:
 
 ```plaintext
 projekt/

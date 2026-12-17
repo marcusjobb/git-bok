@@ -11,6 +11,8 @@ GitHub Actions är ett automatiseringssystem inbyggt direkt i GitHub. Du beskriv
 
 Det vanligaste användningsområdet: **CI/CD** (Continuous Integration / Continuous Deployment). Kör testerna automatiskt varje gång någon pushar. Deploya till produktion automatiskt när en PR mergas till `main`.
 
+Tänk dig en vaktmästare som aldrig sover och gör exakt det som står på lappen. YAML-filen är lappen.
+
 ## Grundbegreppen
 
 ```

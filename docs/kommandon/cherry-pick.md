@@ -15,6 +15,8 @@ git cherry-pick a3f8c21
 
 Det skapar en ny commit på din nuvarande branch med exakt samma ändringar som `a3f8c21`, men med en ny hash.
 
+Precis som namnet säger: du plockar körsbäret och lämnar resten av tårtan.
+
 ## När det är användbart
 
 **Scenario:** Du jobbade på `feature/rabattkod` och fixade en bugg längs vägen. Buggen är akut — den behöver till `main` nu, men feature-branchen är inte klar.

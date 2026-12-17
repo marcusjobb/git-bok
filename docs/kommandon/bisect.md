@@ -44,7 +44,7 @@ Nu vet du var buggen introducerades. Läs committen med `git show a3f8c21`.
 git bisect reset    # återgår till HEAD, sessionen rensas
 ```
 
-Glöm inte att köra det här — annars är du kvar i "detached HEAD"-läge.
+Glöm inte att köra det här, annars är du kvar i "detached HEAD"-läge.
 
 ## Automatiserad bisect
 
@@ -70,3 +70,5 @@ git bisect good deploy-2026-09-16
 ```
 
 Sju frågor från Git senare vet du exakt vilken commit som förstörde det.
+
+Sju frågor istället för åttio tester. Coolt va?

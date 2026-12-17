@@ -72,3 +72,5 @@ Om du är mitt i en rebase med konflikter, löst konflikterna och vill fortsätt
 ```bash
 git rebase --continue
 ```
+
+Lurigt första gången? Ja. Öva på en branch som ingen annan bryr sig om.

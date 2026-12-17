@@ -43,3 +43,5 @@ En kort beskrivning av vad projektet gör.
 | `![alt](bild.png)` | Bild |
 
 Sida-vid-sida-tanken: råtext i Markdown ser konstig ut om du inte känner syntaxen, men renderad på GitHub blir den en ren, läsbar sida — samma fil, två vyer.
+
+Testa gärna i din egen README. Det värsta som kan hända är en rubrik i jättestorlek.

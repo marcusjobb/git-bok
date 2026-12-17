@@ -11,7 +11,7 @@ has_children: true
 {: .important }
 **Det här är inte en kurs.** Det är ett uppslagsverk. Du förväntas inte läsa det från början till slut — du använder det när du kör fast, när du glömt hur ett kommando fungerar, eller när du undrar vad som egentligen händer under huven.
 
-Hitta det du söker, förstå det, gå tillbaka till koden.
+Hitta det du söker, förstå det, gå tillbaka till koden. Och har du raderat något du inte skulle? Andas, Git har förmodligen kvar det.
 
 ---
 

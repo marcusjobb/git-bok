@@ -13,3 +13,5 @@ Git och Markdown är varandras naturliga följeslagare i professionell mjukvaruu
 |------|---------|
 | Markdown-grunder | Syntax, vanliga konstruktioner |
 | README och Pull Request | Hur de skrivs och varför de spelar roll |
+
+Och ja, du kan redan hälften om du någon gång skrivit `**fetstil**` i Discord.

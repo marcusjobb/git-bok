@@ -7,7 +7,7 @@ nav_order: 99
 
 # Testa dig själv — Grunder
 
-Utan att kolla:
+Utan att kolla (vi ser dig):
 
 1. Vilka är de tre områdena i Git, och i vilken ordning flyttar en ändring genom dem?
 

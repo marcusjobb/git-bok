@@ -28,7 +28,7 @@ Allt finns här: commits, resets, checkouts, rebases, merges.
 
 Körde du `git reset --hard` på fel commit? Tappade en branch? Förstörde något med en rebase?
 
-Reflog minns. Och du kan återställa.
+Andas. Reflog minns. Och du kan återställa.
 
 ```bash
 git reflog                     # hitta commit-hashen du vill tillbaka till

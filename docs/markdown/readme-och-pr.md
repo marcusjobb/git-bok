@@ -11,7 +11,7 @@ nav_order: 20
 
 README är projektets välkomstsida — den fil GitHub visar automatiskt när någon besöker ett repo. Varje projekt ska ha en.
 
-En bra README innehåller:
+Tänk dig att någon hittar ditt repo mitt i natten. En bra README innehåller:
 
 1. **Vad projektet är** — en mening
 2. **Hur man kör det** — steg för steg
