@@ -25,6 +25,7 @@ Hitta det du söker, förstå det, gå tillbaka till koden. Och har du raderat n
 | [Branching-strategier](branching-strategier/) | Git Flow, GitHub Flow, Trunk-based development |
 | [Scenarios](scenarios/) | Konkreta problem och hur du löser dem |
 | [GitHub Actions](actions/) | CI/CD — automatisera bygg och tester |
+| [Lathundar](lathund/) | Kommandon och arbetsflöden på en sida |
 | [Markdown](markdown/) | Hur Git och Markdown hänger ihop i praktiken |
 | [Ordlista](ordlista/) | Alla termer samlade för snabbslagning |
 

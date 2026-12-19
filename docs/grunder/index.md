@@ -26,5 +26,6 @@ Med Git finns det alltid bara **en** version av varje fil. Historiken sparas i b
 |------|---------|
 | Git ≠ GitHub | Vad Git är, vad GitHub är, och varför det spelar roll |
 | De tre områdena | Working Directory, Staging Area, Repository |
+| Installera och konfigurera | Ladda ner Git, välj inställningar, berätta för Git vem du är |
 | Vanliga kommandon | status, add, commit, push/pull, clone, init |
 | SSH-nyckel & .gitignore | Ansluta säkert, hålla skräp borta från historiken |
