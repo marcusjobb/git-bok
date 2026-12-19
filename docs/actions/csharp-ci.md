@@ -112,3 +112,20 @@ Lägg det här steget **före** `dotnet restore`. Nästa körning hittar paketen
 Klicka på det röda krysset i GitHub → Actions → jobbet → det specifika steget för att se exakt vilket fel som uppstod.
 
 Och blir det rött första gången? Oh Noes!.. lugnt, det löser vi. Loggen berättar var det gick snett.
+
+## Utöka workflowen
+
+Samma mönster går att bygga vidare på för mer än bara tester:
+
+```yaml
+      - name: Kodtäckning
+        run: dotnet test --collect:"XPlat Code Coverage"
+
+      - name: Publicera artefakt
+        if: github.ref == 'refs/heads/main'
+        run: dotnet publish -c Release -o ./publish
+```
+
+`if: github.ref == 'refs/heads/main'` gör att det sista steget bara körs på `main`, inte på varje pull request. Publicering hör till efter merge, inte till varje förslag på en ändring.
+
+Vill du göra det omöjligt att merga röd kod? Läs [Skydda main med gröna checks](pr-gate.md). Roligare workflows finns bland [exemplen](exempel/index.md), bland annat en som kör ett C#-program.
